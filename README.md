@@ -21,13 +21,13 @@ flowers, same code-built petals, same 60 bpm beat.
 | **A** | white and silver, cool and quiet | deep red, the only warm thing in the frame |
 | **B** | the original red, rose and violet | a white rose, opening, in a colder light |
 
-Both are portrait 9:16 at 1080 × 1920, 30 fps, 15 seconds (the original runs 10),
+Both are portrait 9:16 at 1080 x 1920, 30 fps, 15 seconds (the original runs 10),
 and both end with the camera slowing down and coming to rest on the one flower.
 
 Final frames:
 
-![A](stills/heart-A-final.png)
-![B](stills/heart-B-final.jpg)
+![A](heart-A-final.png)
+![B](heart-B-final.jpg)
 
 Videos: `flower_heart_A.mp4` and `flower_heart_B.mp4`.
 
