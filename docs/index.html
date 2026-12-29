@@ -180,8 +180,8 @@ function drawSpecial(sx, sy, R, open, glow, bright) {
       g.save(); g.rotate(a);
       g.beginPath();
       g.moveTo(0, 0);
-      g.quadraticCurveTo(L*0.45, -L*0.30*bend, L*(0.92 + 0.12*open), -L*0.16);
-      g.quadraticCurveTo(L*0.46, L*0.20*bend, 0, 0);
+      g.quadraticCurveTo(L*0.40, -L*0.48*bend, L*(0.94 + 0.10*open), -L*0.19);
+      g.quadraticCurveTo(L*0.52, L*0.30*bend, 0, 0);
       g.fillStyle = 'rgba(' + (44 + 66*bright|0) + ',' + (4 + 9*bright|0) + ',' + (4 + 7*bright|0) + ',0.58)';
       g.fill();
       g.strokeStyle = 'rgba(' + (146 + 96*bright|0) + ',' + (14 + 26*bright|0) + ',' + (11 + 18*bright|0) + ',' + (0.52 + 0.44*bright).toFixed(2) + ')';
@@ -203,12 +203,12 @@ function drawSpecial(sx, sy, R, open, glow, bright) {
     g.fillStyle = 'rgba(246,196,112,0.92)'; g.fill();
     g.restore();
   }
-  const well = g.createRadialGradient(0, 0, 0, 0, 0, R*0.22);   // the dark mouth in the middle
-  well.addColorStop(0, 'rgba(3,2,4,1)');
-  well.addColorStop(0.65, 'rgba(9,4,7,0.94)');
-  well.addColorStop(1, 'rgba(24,4,7,0)');
+  const well = g.createRadialGradient(0, 0, 0, 0, 0, R*0.15);   // the dark mouth in the middle
+  well.addColorStop(0, 'rgba(3,2,4,0.96)');
+  well.addColorStop(0.6, 'rgba(10,4,7,0.80)');
+  well.addColorStop(1, 'rgba(30,5,8,0)');
   g.fillStyle = well;
-  g.beginPath(); g.arc(0, 0, R*0.22, 0, 6.2832); g.fill();
+  g.beginPath(); g.arc(0, 0, R*0.15, 0, 6.2832); g.fill();
   g.restore();
 }
 
